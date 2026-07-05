@@ -9,7 +9,7 @@ For our 1st year maths module with George (if you remember....) we've used jupyt
 
 ### HOW TO DOWNLOAD CONDA ENVIRONMENT
 
-[Link]([url](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)) to conda installation. \
+Link to conda installation. [Install](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) \
 For simple data analysis purposes, it suffices to download "miniconda", which is a simpler and smaller software than conda/anaconda.
 
 
